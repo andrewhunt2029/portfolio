@@ -20,9 +20,9 @@
 
         .image-row img {
             flex: 1;
-            min-width: 0;
+            width: auto;
             min-height: 0;
-            max-height: 150px;
+            max-height: 200;
         }
 
         @media (max-width: 600px) {
@@ -237,18 +237,37 @@
 
   <main>
     <p>
-      In MECH_ENG 314, I learned how to use Lagrangian mechanics and RK4
+      In MECH_ENG 314, I learned how to use Lagrangian mechanics and 
       integration of differential equations to simulate any mechanical 
       system: a phone hitting the edge of a table, a tennis game in action... 
-      even an astronaut dancing on another planet. 
+      or even a ragdoll simulation with weighted limbs. 
     </p>
 
     <p>
-      I chose to simulate an astronaut, establishing an efficient configuration
-      that modeled the astronaut's mass by considering the position of the 
-      center of the torso and the angle of each limb and the head.
+      For my final project, I chose to simulate an astronaut dancing in space
+      in Python using the Sympy library. To do this,
+      I established five configuration variables that defined the location
+      of all mass, and from them, made five forced Euler-Lagrange equations,
+      considering the "dancing" motion as internal forcing on the angles of each
+      limb——analogous to applied muscular forcing. 
+      I solved
+      these for accelerations of each variable over time, and simulated each
+      timestep using Runge-Kutta integration.
+    </p>
+
+    <p>
+      Additionaly, I coded an impact update condition: when the ends of the limbs
+      hit a certain y-value (the surface of an alien planet), they elastically
+      bounce off of the surface.
+    </p>
+
+    <p>
+      In the final animation function I created, 
+      the blockfigure realistically reacts to impact and appears to float freely
+      in space.
     </p>
   </main>
+
   <!-- SPECIAL: PHOTOGRAPHY -->
 
   <header>
@@ -265,7 +284,7 @@
 
   <main>
     <p>The best money I ever spent was the $500 I put into a 
-      Canon off EBay after my freshman year of high school.
+      Canon from EBay at 15 yeaers old.
       This lucky camera let me run a sports videography business in high school,
       and to photograph people and places I saw on service and immersion trips
       throughout high school and college.
