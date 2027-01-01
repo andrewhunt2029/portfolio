@@ -9,12 +9,14 @@
   <style>
         .image-row {
             display: flex;
-            justify-content: center;
+            justify-content: flex-start;
             gap: 20px;
+            flex-wrap: wrap;
         }
 
         .image-row img {
-            width: 30%;
+            flex: 1;
+            min-width: 0;
             height: auto;
         }
     </style>
@@ -113,14 +115,15 @@
   </header>
 
   <div class="image-row">
-    <img src="assets/project2a.jpg" alt="Project 2A">
+    <img src="assets/project2a.JPG" alt="Project 2A">
     <img src="assets/project2b.JPG" alt="Project 2B">
     <img src="assets/project2c.JPG" alt="Project 2C">
     <img src="assets/project2d.jpeg" alt="Project 2C">
   </div>
 
   <main>
-    <p>Our first day as Northwestern engineering students,
+    <p>
+      Our first day as Northwestern engineering students,
       my team and I were thrown into a bewildering and difficult project: 
       designing a tool for nurses to apply tape to casts for toddlers. 
       Tape application is a tedious 
@@ -162,7 +165,7 @@
 
   <main>
     <p>
-      For my second stint into an intense design project, my team and I 
+      For our second stint into an intense design project, my team and I 
       built the Guide & Glide: a mobility system for a 3-year-old child 
       to play with her toys.
     </p>
